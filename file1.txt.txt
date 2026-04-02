@@ -1,4 +1,0 @@
-git status
-git init
-git merge
-git branch
